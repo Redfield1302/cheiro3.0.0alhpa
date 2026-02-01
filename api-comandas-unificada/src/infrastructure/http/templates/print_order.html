@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Comanda</title></head>
+<body>
+  <h2>Pedido {{orderId}}</h2>
+  <p>Status: {{status}}</p>
+  <p>Total: {{total}}</p>
+  <hr/>
+  <ul>
+    {{#each items}}
+      <li>{{quantity}}x {{name}} - {{totalPrice}}</li>
+    {{/each}}
+  </ul>
+  {{#if notes}}<p><strong>Obs:</strong> {{notes}}</p>{{/if}}
+</body>
+</html>

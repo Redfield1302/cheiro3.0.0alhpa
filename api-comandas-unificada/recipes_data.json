@@ -1,0 +1,1551 @@
+{
+  "tenantId": "planeta-pizza",
+  "inventoryItems": [
+    {
+      "code": "MP 001",
+      "name": "Açucar",
+      "unit": "Kg",
+      "cost": 4.5,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 002",
+      "name": "Alho",
+      "unit": "Kg",
+      "cost": 25.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 003",
+      "name": "Calabresa",
+      "unit": "Kg",
+      "cost": 26.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 004",
+      "name": "Cebola",
+      "unit": "Kg",
+      "cost": 2.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 005",
+      "name": "Corante",
+      "unit": "Kg",
+      "cost": 6.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 006",
+      "name": "Farinha de Trigo",
+      "unit": "Kg",
+      "cost": 5.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 007",
+      "name": "Fermento",
+      "unit": "Kg",
+      "cost": 40.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 008",
+      "name": "Manjericão Fresco",
+      "unit": "Kg",
+      "cost": 1.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 009",
+      "name": "Oleo de Soja",
+      "unit": "Lt",
+      "cost": 10.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 010",
+      "name": "Oregano",
+      "unit": "Kg",
+      "cost": 40.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 011",
+      "name": "Ovo",
+      "unit": "Un",
+      "cost": 0.5333333333333333,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 012",
+      "name": "Queijo Mussarella",
+      "unit": "Kg",
+      "cost": 34.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 013",
+      "name": "Sal",
+      "unit": "Kg",
+      "cost": 2.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 014",
+      "name": "Tomate",
+      "unit": "Kg",
+      "cost": 5.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 015",
+      "name": "pimentão",
+      "unit": "Kg",
+      "cost": 3.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 016",
+      "name": "presunto",
+      "unit": "Kg",
+      "cost": 19.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 017",
+      "name": "file de peito (frango)",
+      "unit": "Kg",
+      "cost": 25.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 018",
+      "name": "requeijão cremoso",
+      "unit": "Kg",
+      "cost": 30.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 019",
+      "name": "gorgonzola",
+      "unit": "Kg",
+      "cost": 50.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 020",
+      "name": "Cream chesse",
+      "unit": "Kg",
+      "cost": 35.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 021",
+      "name": "Bacon",
+      "unit": "Kg",
+      "cost": 31.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 022",
+      "name": "Banana da Terra",
+      "unit": "Kg",
+      "cost": 6.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 023",
+      "name": "lombo defumado",
+      "unit": "Kg",
+      "cost": 30.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 024",
+      "name": "Calabresa",
+      "unit": "Kg",
+      "cost": 26.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 025",
+      "name": "caldo knor",
+      "unit": "Un",
+      "cost": 0.75,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 026",
+      "name": "carne seca",
+      "unit": "Kg",
+      "cost": 45.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 027",
+      "name": "requeijão cremoso",
+      "unit": "Kg",
+      "cost": 50.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 028",
+      "name": "milho verde",
+      "unit": "Kg",
+      "cost": 14.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 029",
+      "name": "EmbalagemN30",
+      "unit": "Un",
+      "cost": 1.2,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 030",
+      "name": "EmbalagemN35",
+      "unit": "Un",
+      "cost": 0.9,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 031",
+      "name": "EmbalagemN40",
+      "unit": "Un",
+      "cost": 1.6,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 032",
+      "name": "atum",
+      "unit": "Kg",
+      "cost": 30.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 033",
+      "name": "pimenta calabresa",
+      "unit": "Kg",
+      "cost": 25.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 034",
+      "name": "Goiabada Cremosa",
+      "unit": "Kg",
+      "cost": 10.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 035",
+      "name": "brigadeiro",
+      "unit": "Kg",
+      "cost": 20.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 036",
+      "name": "Granulado",
+      "unit": "Kg",
+      "cost": 20.0,
+      "quantity": 0,
+      "minimum": 0
+    },
+    {
+      "code": "MP 037",
+      "name": "Azeitona",
+      "unit": "Kg",
+      "cost": 33.5,
+      "quantity": 0,
+      "minimum": 0
+    }
+  ],
+  "products": [
+    {
+      "code": "1",
+      "name": "Pizza Calabresa Família",
+      "category": "Pizza",
+      "unit": "Un",
+      "cost": 18.133944444444445,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "2",
+      "name": "Pizza Mussarela Família",
+      "category": "Pizza",
+      "unit": "Un",
+      "cost": 16.52697222222222,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "3",
+      "name": "Pizza Frango Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 22.168972222222223,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "4",
+      "name": "Pizza Carne Seca Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 22.906972222222223,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "5",
+      "name": "Pizza Napolitana Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 14.806972222222221,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "6",
+      "name": "Pizza Milho Verde Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 16.84325,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "7",
+      "name": "Pizza Presunto Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 16.893250000000002,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "8",
+      "name": "Pizza 4 Queijos Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 19.16325,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "9",
+      "name": "Pizza Atum  Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 22.80697222222222,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "10",
+      "name": "Pizza Baiana  Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 21.463250000000002,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "11",
+      "name": "Pizza Lombinho   Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 17.04325,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "12",
+      "name": "Pizza Marguerita Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 14.806972222222221,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "13",
+      "name": "Pizza Frango tunado  Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 24.428472222222222,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "14",
+      "name": "Pizza Portuguesa Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 16.476972222222223,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "15",
+      "name": "Pizza Romeu e julieta  Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 20.926972222222222,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "16",
+      "name": "Pizza Brigadeiro  Família",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.7265,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "17",
+      "name": "Pizza Calabresa Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.671916666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "18",
+      "name": "Pizza Mussarela Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.634416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "19",
+      "name": "Pizza Frango Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 13.255916666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "20",
+      "name": "Pizza Carne Seca Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 15.98441666666667,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "21",
+      "name": "Pizza Napolitana Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 9.984416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "22",
+      "name": "Pizza Milho Verde Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.034416666666669,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "23",
+      "name": "Pizza Presunto Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 13.034416666666669,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "24",
+      "name": "Pizza 4 Queijos Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 13.484416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "25",
+      "name": "Pizza Atum  Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 15.234416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "26",
+      "name": "Pizza Baiana  Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 16.864416666666667,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "27",
+      "name": "Pizza Lombinho Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 15.234416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "28",
+      "name": "Pizza Marguerita Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 10.234416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "29",
+      "name": "Pizza Frango tunado Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 15.835416666666669,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "30",
+      "name": "Pizza Portuguesa Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.351083333333335,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "31",
+      "name": "Pizza Romeu e julieta Grande",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 13.334416666666668,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "32",
+      "name": "Pizza Brigadeiro  Grande",
+      "category": null,
+      "unit": "Un",
+      "cost": 0.0,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "33",
+      "name": "Pizza Calabresa Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 11.159511111111112,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "34",
+      "name": "Pizza Mussarela Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 9.983627777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "35",
+      "name": "Pizza Frango Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 10.284627777777777,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "36",
+      "name": "Pizza Carne Seca Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 15.409511111111112,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "37",
+      "name": "Pizza Napolitana Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 9.508627777777777,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "38",
+      "name": "Pizza Milho Verde Média",
+      "category": "piazza",
+      "unit": "Un",
+      "cost": 10.98862777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "39",
+      "name": "Pizza Presunto Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 0.0,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "40",
+      "name": "Pizza 4 Queijos Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 10.388627777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "41",
+      "name": "Pizza Atum  Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 11.608627777777777,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "42",
+      "name": "Pizza Baiana  Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 14.598627777777779,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "43",
+      "name": "Pizza Lombinho Média",
+      "category": "piazza",
+      "unit": "Un",
+      "cost": 13.108627777777777,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "44",
+      "name": "Pizza Marguerita Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 9.618627777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "45",
+      "name": "Pizza Frango tunado Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 13.42462777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "46",
+      "name": "Pizza Portuguesa Média",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 12.818627777777778,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "47",
+      "name": "Pizza Romeu e julieta Média",
+      "category": null,
+      "unit": "Un",
+      "cost": 0.0,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "48",
+      "name": "Pizza Brigadeiro  Média",
+      "category": null,
+      "unit": "Un",
+      "cost": 0.0,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "49",
+      "name": "Pizza familia frango capira",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 18.331016666666667,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "50",
+      "name": "pizza bacon chesse familia",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 19.750899999999998,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "51",
+      "name": "pizza",
+      "category": null,
+      "unit": "Un",
+      "cost": 0.0,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "52",
+      "name": "pizza0000",
+      "category": "pizza",
+      "unit": "Un",
+      "cost": 22.71383333333333,
+      "type": "PRODUCED",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "301",
+      "name": "Molho de Tomate",
+      "category": "Molho",
+      "unit": "Kg",
+      "cost": 4.911666666666666,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "302",
+      "name": "Massa Pizza",
+      "category": "Massa",
+      "unit": "Kg",
+      "cost": 4.725555555555555,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "303",
+      "name": "Recheio de Frango",
+      "category": "recheio",
+      "unit": "Porção",
+      "cost": 1.3405,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "304",
+      "name": "Recheio de Carne Seca",
+      "category": "Recheio",
+      "unit": "Porção",
+      "cost": 2.2500000000000004,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "305",
+      "name": "Recheio 4 Queijos",
+      "category": "Recheio",
+      "unit": "Un",
+      "cost": 13.06325,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    },
+    {
+      "code": "306",
+      "name": "Recheio de presunto",
+      "category": "recheio",
+      "unit": "Porção",
+      "cost": 0.855,
+      "type": "BASE",
+      "price": 0.0,
+      "active": true
+    }
+  ],
+  "recipes": [
+    {
+      "productCode": "1",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 003",
+          "quantity": 0.15
+        },
+        {
+          "inventoryCode": "MP 004",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "2",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.35
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "3",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 018",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "4",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 004",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "5",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 014",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "6",
+      "items": [
+        {
+          "inventoryCode": "MP 028",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "7",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 016",
+          "quantity": 0.15
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "8",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 020",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 018",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 019",
+          "quantity": 0.02
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "9",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 032",
+          "quantity": 0.3
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "10",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 003",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 033",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 004",
+          "quantity": 0.035
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "11",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 023",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "12",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 014",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "13",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 021",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 020",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "14",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 016",
+          "quantity": 0.25
+        },
+        {
+          "inventoryCode": "MP 015",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "15",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.3
+        },
+        {
+          "inventoryCode": "MP 034",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        },
+        {
+          "inventoryCode": "MP 018",
+          "quantity": 0.15
+        }
+      ]
+    },
+    {
+      "productCode": "16",
+      "items": [
+        {
+          "inventoryCode": "MP 035",
+          "quantity": 0.25
+        },
+        {
+          "inventoryCode": "MP 031",
+          "quantity": 1.0
+        },
+        {
+          "inventoryCode": "MP 036",
+          "quantity": 0.2
+        }
+      ]
+    },
+    {
+      "productCode": "17",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 003",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        },
+        {
+          "inventoryCode": "MP 037",
+          "quantity": 0.025
+        }
+      ]
+    },
+    {
+      "productCode": "18",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.27
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "19",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "20",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "21",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 014",
+          "quantity": 0.15
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "22",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        },
+        {
+          "inventoryCode": "MP 028",
+          "quantity": 0.2
+        }
+      ]
+    },
+    {
+      "productCode": "23",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 016",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "24",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 018",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        },
+        {
+          "inventoryCode": "MP 020",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 019",
+          "quantity": 0.02
+        }
+      ]
+    },
+    {
+      "productCode": "25",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 032",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "26",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 003",
+          "quantity": 0.03
+        },
+        {
+          "inventoryCode": "MP 004",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "27",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 023",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "28",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 014",
+          "quantity": 0.2
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "29",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 021",
+          "quantity": 0.07
+        },
+        {
+          "inventoryCode": "MP 020",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    },
+    {
+      "productCode": "30",
+      "items": [
+        {
+          "inventoryCode": "MP 012",
+          "quantity": 0.17
+        },
+        {
+          "inventoryCode": "MP 016",
+          "quantity": 0.1
+        },
+        {
+          "inventoryCode": "MP 011",
+          "quantity": 2.0
+        },
+        {
+          "inventoryCode": "MP 015",
+          "quantity": 0.05
+        },
+        {
+          "inventoryCode": "MP 010",
+          "quantity": 0.01
+        },
+        {
+          "inventoryCode": "MP 030",
+          "quantity": 1.0
+        }
+      ]
+    }
+  ]
+}
